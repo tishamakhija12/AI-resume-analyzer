@@ -28,7 +28,7 @@ AI Resume Analyzer is a smart web application that helps users improve their res
 ## ▶️ How to Run Locally
 
 ### 1. Clone the repository
-git clone https://github.com/your-username/AI-resume-analyzer.git
+git clone https://github.com/tishamakhija12/AI-resume-analyzer.git
 
 ### 2. Install dependencies
 npm install
